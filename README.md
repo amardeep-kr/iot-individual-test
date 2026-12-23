@@ -1,22 +1,22 @@
 <!-- iotcircle:readme-overview:start -->
-# Your Project Title
+# Test IoT Monitoring System
 
-> A short description of the project\.
+> This is a dummy IoT project created to test the IoT Circle submission and review process\.
 
 ## Project at a Glance
 
 | Item | Details |
 |---|---|
-| Student | Your Name |
-| University | Your University |
+| Student |Amardeep Kumar |
+| University | University of Oulu |
 | Programme | Master's Programme |
-| Country | Country |
+| Country | Finland |
 | Year | 2026 |
 | Supervisor | Supervisor Name |
 | Topics | IoT, Embedded Systems |
-| Hardware | Device or platform |
-| Software | Language or framework |
-| Status | in\-progress |
+| Hardware | Raspberry Pi Pico W |
+| Software | MicroPython |
+| Status | Test project only |
 <!-- iotcircle:readme-overview:end -->
 
 ## What did I build?
